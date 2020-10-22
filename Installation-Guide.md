@@ -22,3 +22,38 @@ Linux and OSx systems Terminal window:<br />
 It also assumes you know which directory your web browser will download files into, by default this is the Downloads directory under your home directory.
 
 If you have changed your web browser's download directory, please make the appropriate changes to the instructions, below.
+
+
+== <span id="anchor-3"></span>Vagrant Terminology ==
+
+Vagrant is an open source command line environment created by HashiCorp to help with the distribution and customization of virtual machines and docker images. It has its own terminology, see below. It runs on Linux, Windows and OSx. The terms, below, will be used in the rest of this document.
+
+{|
+| base box
+| A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat_build is based on an Ubuntu 18.04 base box.
+|-
+| box
+| A virtual machine instance, defined by a Vagrantfile, see below. AKA guest.
+|-
+| guest
+| See box, above.
+|-
+| host
+| The &quot;real&quot; machine running Linux, Windows or OSx.
+|-
+| plugin
+| An add-on to Vagrant, allowing enhancement and/or customization.
+|-
+| provider
+| The virtual machine's virtualization application or environment. The default is VirtualBox. There are a host of other providers available, including VMware, esxi, Digital Ocean, AWS, Google, Azure and docker. A Vagrantfile can specify one or more providers. The providers are checked in a user specified order to see which is to be used.
+|-
+| snapshot
+| A method to quickly save and possibly restore the state of a box. Saving or restoring a sanpshot takes seconds.
+|-
+| Vagrantfile
+| Text file description of a box.
+|}
+
+<ul>
+<li>=  =
+</li></ul>
