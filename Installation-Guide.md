@@ -16,6 +16,9 @@ Windows systems:
 * Powershell Window<br />
     cd ~
 
+Linux and OSx systems Terminal window:
+    cd ~
+
 It also assumes you know which directory your web browser will download files into, by default this is the Downloads directory under your home directory.
 
 If you have changed your web browser's download directory, please make the appropriate changes to the instructions, below.
