@@ -12,9 +12,9 @@ This document assumes that you know how to get to your home directory from the c
 Windows systems:
 
 * Command Prompt Window<br />
-cd \Users\[your user id]
+    cd \Users\[your user id]
 * Powershell Window<br />
-cd ~
+    cd ~
 
 It also assumes you know which directory your web browser will download files into, by default this is the Downloads directory under your home directory.
 
