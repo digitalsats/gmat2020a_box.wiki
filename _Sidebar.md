@@ -1,3 +1,2 @@
-# Home
 # Installation Guide
 ## Introduction
