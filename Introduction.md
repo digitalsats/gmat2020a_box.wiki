@@ -3,13 +3,13 @@
 To simplify setting up the GMAT build environment, the Smallsats open
 source project is providing an Ubuntu virtual machine with the GMAT
 development environment preinstalled. This is packaged as a Vagrant
-virtual machine, [box](###Vagrant-Terminology|outline), and
+virtual machine, [box](https://github.com/digitalsats/gmat2020a_box/wiki/Introduction#vagrant-terminology), and
 accompanying bash scripts.
 
 This write up is intended to guide those interested on installing the
 GMAT development virtual machine using Vagrant. It assumes nothing other
 than a fairly recent version of the
-[host](#Vagrant-Terminology|outline) operating system, Linux,
+[host](https://github.com/digitalsats/gmat2020a_box/wiki/Introduction#vagrant-terminology) operating system, Linux,
 Windows or OSX is available.
 
 If desired, you may also use an Ubuntu 18.04 native host and clone the
