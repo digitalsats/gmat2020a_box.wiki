@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 To simplify setting up the GMAT build environment, the Smallsats open
 source project is providing an Ubuntu virtual machine with the GMAT
@@ -19,7 +19,7 @@ skip to the [section on installing GMAT dependencies](#6.4.Install GMAT Dependen
 In the near future, OSX and Windows native development boxes will be
 made available.
 
-### Assumptions
+## Assumptions
 
 This document assumes that you know how to get to your home directory
 from the command line:
@@ -48,7 +48,7 @@ directory.
 If you have changed your web browser's download directory, please make
 the appropriate changes to the instructions, below.
 
-### Vagrant Terminology
+## Vagrant Terminology
 
 Vagrant is an open source command line environment created by HashiCorp
 to help with the distribution and customization of virtual machines and
