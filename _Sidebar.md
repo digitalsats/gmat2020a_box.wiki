@@ -1,3 +1,3 @@
 # Installation Guide
 ## Installing on a Windows 10 System
-## Installation on an Ubuntu Host System
+## Installing on an Ubuntu Host System
