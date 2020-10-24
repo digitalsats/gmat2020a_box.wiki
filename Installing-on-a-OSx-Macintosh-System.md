@@ -17,7 +17,7 @@ has administrative capabilities.
 
 Check to see if XCode is already installed by invoking Launchpad, then
 type xcode in Launchpad's search bar. If XCode is already installed,
-skip to [the next section](#4.1.2.HomeBrew|outline).
+skip to [the HomeBrew section](https://github.com/digitalsats/gmat2020a_box/wiki/Installing-on-a-OSx-Macintosh-System#homebrew).
 
 XCode can take several hours to install, even on a fast network, so be
 prepared. If you do not have XCode installed:
