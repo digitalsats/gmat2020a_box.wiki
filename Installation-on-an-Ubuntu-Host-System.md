@@ -1,5 +1,3 @@
-# Installation on an Ubuntu Host System
-
 Log into your system as a user that has sudo privileges.
 
 ## Install Prerequisites
