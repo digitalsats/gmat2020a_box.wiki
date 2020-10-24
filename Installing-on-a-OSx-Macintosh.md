@@ -1,0 +1,139 @@
+This section is intended to guide digitalsats open source team members on
+installing the GMAT development virtual machine using Vagrant on OSx. It
+assumes nothing other than OSx has been installed.
+
+Unfortunately, one of the prerequisites, XCode, required an Apple
+Developer License until OSx release 10.9 Mavericks. Unless the team
+member has an active Apple Developer License, OSx 10.9 is the minimum
+release that can be used.
+
+# Install Prerequisites
+
+Our Vagrant box has four prerequisites, XCode, Homebrew, git, Virtual
+Box and Vagrant. To install many of these, log into your OSx machine as a user that
+has administrative capabilities.
+
+## XCode
+
+Check to see if XCode is already installed by invoking Launchpad, then
+type xcode in Launchpad's search bar. If XCode is already installed,
+skip to [the next section](#4.1.2.HomeBrew|outline).
+
+XCode can take several hours to install, even on a fast network, so be
+prepared. If you do not have XCode installed:
+
+1. Start the App Store.
+2. Find XCode
+3. Install it. (As previously noted, be prepared to do something else for a few hours.)
+
+## HomeBrew
+
+If you do not have HomeBrew installed:
+
+Open the Terminal App and enter:  
+
+``` command
+ruby -e "$(curl -fsSL <https://raw.githubusercontent.com/Homebrew/install/master/install>)"  
+```
+
+You will see messages in the Terminal explaining what you need to do to complete the installation process.
+
+If you already have Homebrew installed, enter:  
+
+``` command
+brew update  
+brew upgrade  
+```
+
+to update HomeBrew.
+
+## git
+
+### Check If git Has Been Installed
+
+git is usually installed as part of the XCode command line tools
+package. To see if git has been installed enter in the terminal app, enter:
+
+``` command
+git --version
+```
+
+If git is installed, skip to the [VirtualBox](https://github.com/digitalsats/gmat2020a_box/wiki/_new#virtualbox)
+section. Otherwise install git via Homebrew.
+
+### Install git
+
+From a Terminal window enter:
+
+``` command
+brew install git
+```
+
+### VirtualBox
+
+#### Install VirtualBox
+
+To install Virtual Box with HomeBrew, enter:  
+
+``` command
+brew cask install virtualbox  
+brew cask install virtualbox-extension-pack
+```
+
+in a terminal window.
+
+### Verify VirtualBox Is Installed and Can Perform Commands
+
+Vagrant does not use the Virtual Box GUI, but uses the VboxManage
+command, instead.
+
+Verify the installation by entering:
+
+``` command
+vboxmanage –-version
+```  
+
+Verify Virtual Box can run a virtual machine by entering:  
+
+``` command
+vboxmanage createvm --name temporary --ostype Ubuntu\_64 --register  
+vboxmanage startvm temporary --type headless
+```
+
+Look for the message:
+ 
+``` console 
+VM "temporary" has been successfully started
+```
+
+Delete the temporary VM by issuing the following commands:  
+
+``` command
+vboxmanage controlvm temporary poweroff  
+vboxmanage unregistervm --delete temporary
+```
+
+## Vagrant
+
+### Install Vagrant
+
+Enter:
+
+``` command
+brew cask install vagrant
+```
+
+### Verify Vagrant Install
+
+Verify vagrant is installed by entering:
+
+``` command
+vagrant --version
+```
+
+The version should match the version downloaded from the Vagrant web
+site.
+
+Congratulations, you have installed Vagrant on your OSX machine. Please
+skip to the section on [obtaining the Digital Sats
+repository](#5.Obtain the Digital Sats Repository|outline)
