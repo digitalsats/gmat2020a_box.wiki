@@ -1,10 +1,10 @@
 Log into your system as a user that has sudo privileges.
 
-## Install Prerequisites
+# Install Prerequisites
 
-### git
+## git
 
-#### Install git
+### Install git
 
 In a terminal window, enter:
 
@@ -14,7 +14,7 @@ sudo apt install git -y
 
 to install the git command.
 
-#### Verify git Install
+### Verify git Install
 
 In a terminal window, enter:
 
@@ -24,9 +24,9 @@ git --version
 
 The git version should be displayed.
 
-### VirtualBox
+## VirtualBox
 
-#### Get the VirtualBox Installation Files
+### Get the VirtualBox Installation Files
 
 Open a browser window to [*Virtual
 Box*](https://www.virtualbox.org/wiki/Downloads). Select the
@@ -35,14 +35,14 @@ VirtualBox Extension Pack to download the platform independent
 your Ubuntu distribution to download the .deb file to your Downloads
 directory.
 
-#### Install VirtualBox
+### Install VirtualBox
 
 Enter:
 ``` command
 sudo apt install Downloads/[VirtualBox .deb file just downloaded]
 ```
 
-#### Install VirtualBox Extensions
+### Install VirtualBox Extensions
 
 Installing the Virtual Box extension pack is a little more involved. To
 install it you must use the VBoxManage command line:
@@ -69,7 +69,7 @@ text to the command:
 sudo vboxmanage extpack install --accept-license=xxx Downloads/[Oracle Extension Pack just downloaded]
 ```
 
-#### Verify VirtualBox Is Installed and Can Perform Commands
+### Verify VirtualBox Is Installed and Can Perform Commands
 
 Vagrant does not use the Virtual Box GUI, but uses the VBoxManage
 command, instead.
@@ -142,7 +142,7 @@ sudo chown root:root vagrant
 sudo mv vagrant [path directory]
 ```
 
-#### Verify Vagrant Install
+### Verify Vagrant Install
 
 Verify vagrant is installed by entering
 
@@ -156,4 +156,3 @@ site.
 Congratulations, you have installed Vagrant on your Ubuntu machine.
 Please skip to the section on [obtaining the Digital Sats
 repository](#5.Obtain the Digital Sats Repository|outline).
-
