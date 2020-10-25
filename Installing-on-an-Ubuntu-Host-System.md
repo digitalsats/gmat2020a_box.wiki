@@ -2,10 +2,10 @@ Log into your system as a user that has sudo privileges.
 
 # Install Prerequisites
 
-The GMAT2020_boxx has three host prerequisites, git, Virtual Box and
+The GMAT2020_boxx has three host prerequisites, a git client, Virtual Box and
 Vagrant.
 
-## git
+## Git Client
 
 See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
 
@@ -84,9 +84,9 @@ VBoxManage controlvm temporary poweroff
 VBoxManage unregistervm --delete temporary
 ```
 
-### Vagrant
+## Vagrant
 
-#### Install Vagrant
+### Install Vagrant
 
 Open a browser to the [*Vagrant download
 page*](https://www.vagrantup.com/downloads.html).
