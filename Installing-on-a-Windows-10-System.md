@@ -3,10 +3,10 @@
 
 Log into your system as a user that has Admin privileges.
 
-The GMAT2020_boxx has three host prerequisites, git, Virtual Box and
+The GMAT2020_boxx has three host prerequisites, a git client, Virtual Box and
 Vagrant.
 
-## git
+## Git Client
 
 See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
 
