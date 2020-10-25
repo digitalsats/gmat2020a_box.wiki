@@ -9,7 +9,7 @@ release that can be used.
 
 # Install Prerequisites
 
-Our Vagrant box has four prerequisites, XCode, Homebrew, git, Virtual
+Our Vagrant box has five prerequisites, XCode, Homebrew, a git client, Virtual
 Box and Vagrant. To install many of these, log into your OSx machine as a user that
 has administrative capabilities.
 
@@ -49,9 +49,9 @@ to update HomeBrew.
 
 ## git
 
-### Check If git Has Been Installed
+### Check If a Git Client Has Been Installed
 
-git is usually installed as part of the XCode command line tools
+git is often installed as part of the XCode command line tools
 package. To see if git has been installed enter in the terminal app, enter:
 
 ``` command
@@ -59,15 +59,11 @@ git --version
 ```
 
 If git is installed, skip to the [VirtualBox](https://github.com/digitalsats/gmat2020a_box/wiki/_new#virtualbox)
-section. Otherwise install git via Homebrew.
+section.
 
-### Install git
+## A Git Client
 
-From a Terminal window enter:
-
-``` command
-brew install git
-```
+See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
 
 ### VirtualBox
 
