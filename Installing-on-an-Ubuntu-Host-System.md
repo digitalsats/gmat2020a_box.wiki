@@ -2,6 +2,9 @@ Log into your system as a user that has sudo privileges.
 
 # Install Prerequisites
 
+The GMAT2020_boxx has three host prerequisites, git, Virtual Box and
+Vagrant.
+
 ## git
 
 See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
