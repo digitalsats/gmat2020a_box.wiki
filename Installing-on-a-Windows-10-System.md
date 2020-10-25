@@ -8,36 +8,7 @@ Vagrant.
 
 ## git
 
-You will need a git tool to download and modify the GMAT development
-environment. Two commonly used tools are available.
-
-### git Command Line
-
-If you are familiar with the Windows command line, go to the [git for
-Windows download site](https://git-scm.com/download/win) and download
-the appropriate git executable for 64 bit Windows. Use File Explorer to
-find the git command line file just downloaded and then execute the .exe
-file just downloaded.
-
-Verify the git command is installed properly by opening the Git Bash
-icon. Verify the installation by entering:
-
-``` command
-git --version
-```
-
-### git GUI
-
-The most common git GUI for windows is
-[TortoiseGit](https://tortoisegit.org/download/). Go to its download
-page and download it to your downloads directory. Use File Explorer to
-find the TortoiseGit .msi file just downloaded and then double click on
-the file just downloaded to install TortoiseGit.
-
-Verify TortoiseGit by right clicking on your desktop. The Explorer drop
-down menu will appear. In the Explorer drop down menu, select Tortoise
-git and then the About submenu icon. The version of TortoiseGit just
-downloaded will be displayed.
+See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
 
 ## VirtualBox
 
