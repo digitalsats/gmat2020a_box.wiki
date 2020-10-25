@@ -3,7 +3,7 @@
 
 Log into your system as a user that has Admin privileges.
 
-Our Vagrant box has three host prerequisites, git, Virtual Box and
+The GMAT2020_boxx has three host prerequisites, git, Virtual Box and
 Vagrant.
 
 ## git
