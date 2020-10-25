@@ -10,7 +10,7 @@ release that can be used.
 # Install Prerequisites
 
 Our Vagrant box has five prerequisites, XCode, Homebrew, a git client, Virtual
-Box and Vagrant. To install many of these, log into your OSx machine as a user that
+Box and Vagrant. To install these, log into your OSx machine as a user that
 has administrative capabilities.
 
 ## XCode
@@ -19,6 +19,7 @@ Check to see if XCode is already installed by invoking Launchpad, then
 type xcode in Launchpad's search bar. If XCode is already installed,
 skip to [the HomeBrew section](https://github.com/digitalsats/gmat2020a_box/wiki/Installing-on-a-OSx-Macintosh-System#homebrew).
 
+### Install XCode
 XCode can take several hours to install, even on a fast network, so be
 prepared. If you do not have XCode installed:
 
@@ -26,8 +27,24 @@ prepared. If you do not have XCode installed:
 2. Find XCode
 3. Install it. (As previously noted, be prepared to do something else for a few hours.)
 
+### Install XCode Command Line Tools
+Open the Terminal App and enter:
+``` command
+sudo xcode-select --install
+```
+
+If the XCode Command Line Tools are already installed, an error message will appear.
+
 ## HomeBrew
 
+### Check if HomeBrew is installed by opening the Terminal App and entering:
+
+``` command
+brew --version
+```
+
+If HomeBrew is installed, it will display its version.
+ 
 If you do not have HomeBrew installed:
 
 Open the Terminal App and enter:  
