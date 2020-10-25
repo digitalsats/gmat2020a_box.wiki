@@ -4,25 +4,7 @@ Log into your system as a user that has sudo privileges.
 
 ## git
 
-### Install git
-
-In a terminal window, enter:
-
-``` command
-sudo apt install git -y
-```
-
-to install the git command.
-
-### Verify git Install
-
-In a terminal window, enter:
-
-``` command
-git --version
-```
-
-The git version should be displayed.
+See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
 
 ## VirtualBox
 
