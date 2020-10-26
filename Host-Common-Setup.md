@@ -16,7 +16,7 @@ The easiest way to to obtain the repository is to copy the repository's URL and 
 or if using a git command line tool, enter:
 
 ``` command
-cd \~  
+cd ~  
 git clone https://github.com/digitalsats/gmat2020a_box
 ```
 
@@ -67,7 +67,7 @@ following sequence from the same directory the Vagrantfile is in.
 
 ``` command
 vagrant halt  
-vagrant snapshot restore \[name\]  
+vagrant snapshot restore [name]  
 vagrant up  
 vagrant ssh
 ```
