@@ -5,3 +5,4 @@
 ## [Installing on an OSx Macintosh System](https://github.com/digitalsats/gmat2020a_box/wiki/Installing-on-a-OSx-Macintosh-System)
 ## [Host Common Setup](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup)
 ## [Box Setup](https://github.com/digitalsats/gmat2020a_box/wiki/Box-Setup)
+## [Viewing the GMAT GUI](https://github.com/digitalsats/gmat2020a_box/wiki/Viewing-the-GMAT-GUI)
