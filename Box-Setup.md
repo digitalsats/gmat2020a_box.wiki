@@ -1,72 +1,80 @@
-To bring up the GMAT2020a Box perform the following steps for all platforms.
+# Install GMAT Dependencies
 
-# Obtain the digitalsats/gmat2020a_box Repository
+The /vagrant directory in the gmat\_build box will point to the directory containing the box's
+Vagrantfile and all installation scripts.
+You can use this for transferring files to and from the box.
 
-On your host machine use a web browser to navigate to the [digitalsats/gmat2020a_box repository](https://github.com/digitalsats/gmat2020a_box).
+On your host machine, issue:
+``` command
+vagrant ssh
+```
+from the gmat2020a_box directory, if not already logged into the gmat2020a_box.
 
-On the right side of the page, there will be a green Code button.
-Click it and copy the web address of the repository to your clipboard, or 
+All the shell scripts discussed in the rest of this document are designed to be restartable, as they may take a long time to run.
+They are also designed to be run from any directory.
+So they can be invoked by issuing:
 
+``` command
+/vagrant/[scriptname].sh
+```
+or
 
-cd \~  
-git clone
-\\https://github.com/digitalsats/Install\_Development\_Environment
-\\gmat2020a\_box
+``` command
+cd /vagrant
+./[scriptname].sh
+```
 
-This will create a gmat2020a\_box directory and clone the installation
-repository to it.
+or
 
-<span id="anchor-40"></span>Vagrant Box Setup
----------------------------------------------
+``` command
+cd
+cp -p /vagrant/*.sh .
+./[scriptname].sh
+```
+or
 
-All of the scripts included in the GMAT Vagrant box repository, create
-log files in the vagrant user's $HOME/GMAT\_Install\_Script\_Logs
-directory, for tracking and debugging purposes. If you run into
-difficulties or have questions, please check the log files first.
+Just about anything else.
+The rest of this document will use the
 
-<span id="anchor-41"></span>Install GMAT Dependencies
------------------------------------------------------
+``` command
+/vagrant/[scriptname].sh
+```
+syntax, although any of the above can be used.
 
--   The /vagrant directory in the gmat\_build box will point to the
-    *gmat\_build *directory on your host machine. You can use this for
-    transferring files.
--   On your host machine, issue:
--    vagrant ssh
--   from the directory containing the Vagrantfile.
--   On the gmat\_build box issue:
--    cd
--    cp -p /vagrant/\*.sh .
--    ./gmat\_dependencies.sh
--   
--   This will install and build all the GMAT dependencies. This step may
-    take several hours. It should only have to be run once per GMAT
-    release.
--   This might be a good place to take a snapshot, see
-    [Snapshots](#6.1.Snapshots|outline).
+On the gmat\_build box issue:
+``` command
+/vagrant/gmat_dependencies.sh
+```
 
-<span id="anchor-42"></span>Running cmake For the First Time
-------------------------------------------------------------
+This will install and build all the GMAT dependencies. This step may
+take several hours. It should only have to be run once on each gmat2020a_box.
 
--   On your host machine, issue:
+After the script completes, it might be a good place to take a snapshot, see
+[Snapshots](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#snapshots).
 
--    vagrant ssh
+# Running cmake For the First Time
 
--   from the directory containing the Vagrantfile.
+The buildGMAT.xh script is designed to be run after all dependencies are installed by gmat_dependencies.sh and 
+every time a source alteration is made.
 
--   To create NASA GMAT executables, issue:
+On your host machine, issue:
 
-    -   -   -   -    ./buildGMAT.sh
+``` command
+vagrant ssh
+```
 
--   
+To create NASA GMAT executables, issue:
 
--   This will run cmake and make against the "official" GMAT directory.
-    Two executables will be created in GMAT-R2019aBeta1/application/bin:
+``` command
+/vagrant/buildGMAT.sh
+``` 
 
--   GMAT - The display version, this must be run from an RDP/VNC desktop
-    viewer, an XTerminal or from the virtual box's GUI terminal, see
-    [Viewing the GMAT GUI](#7.Viewing the GMAT GUI|outline), below.
+This will run the cmake and make commands against the "official" GMAT directory.
+Two executables will be created in ~/gmat/application/bin.
 
--   GMATConsole - the linemode console version.
+* GMAT - The display version. This can be run from an an ssh session, if your host has an X server, an RDP/VNC desktop viewer, an XTerminal or from the virtual box's GUI terminal, see
+[Viewing the GMAT GUI](Viewing the GMAT GUI|outline), below.
+* GMATConsole - the line mode console version.
 
--   This might be a good place to take a snapshot, see
-    [Snapshots](#6.1.Snapshots|outline).
+After the script completes, it might be a good place to take a snapshot, see
+[Snapshots](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#snapshots).
