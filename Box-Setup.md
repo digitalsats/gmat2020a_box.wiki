@@ -54,7 +54,7 @@ After the script completes, it might be a good place to take a snapshot, see
 
 # Running cmake For the First Time
 
-The buildGMAT.xh script is designed to be run after all dependencies are installed by gmat_dependencies.sh and 
+The buildGMAT.sh script is designed to be run after all dependencies are installed by gmat_dependencies.sh and 
 every time a source alteration is made.
 
 On your host machine, issue:
