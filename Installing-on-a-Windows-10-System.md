@@ -8,7 +8,7 @@ Vagrant.
 
 ## Git Client
 
-See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
+See [Git Client](./Git-Client), above.
 
 ## VirtualBox
 
