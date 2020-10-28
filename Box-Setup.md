@@ -50,7 +50,7 @@ This will install and build all the GMAT dependencies. This step may
 take several hours. It should only have to be run once on each gmat2020a_box.
 
 After the script completes, it might be a good place to take a snapshot, see
-[Snapshots](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#snapshots).
+[Snapshots](./Host-Common-Setup#snapshots).
 
 # Running cmake For the First Time
 
@@ -77,4 +77,4 @@ Two executables will be created in ~/gmat/application/bin.
 * GMATConsole - the line mode console version.
 
 After the script completes, it might be a good place to take a snapshot, see
-[Snapshots](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#snapshots).
+[Snapshots](./Host-Common-Setup#snapshots).
