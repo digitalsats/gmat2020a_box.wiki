@@ -13,30 +13,12 @@ server.
 from your host OS's VNC viewer. An **add\_vncserver.sh** script file is
 included in the repository file to install and configure gmat\_build's VNC
 server.
-* X - if you are comfortable with configuring the X Windowing System and your host's X server and SSH daemon,
-X will work, via the  
-
-``` command
-vagrant ssh
-``` 
-
-command, and run on all supported hosts.
-* Virtual Box Console - You will have to modify the Vagrantfile and your Ubuntu
-box via both VBoxManage and the VirtualBox GUI, to enable the Ubuntu
-console, see [VirtualBox Provided Console**](#_toc572). Then
-enter:  
-
-``` command
-/vagrant/createGMATLauncher.sh
-```
-
-from a vagrant ssh session on your box to create a desktop GMAT
-icon. As the console is available in VirtualBox, it will run on any
-supported host.
+* Virtual Box Console - You will have to modify the Vagrantfile and your Ubuntu box via both VBoxManage and the VirtualBox GUI, to enable the Ubuntu console, see [VirtualBox Provided Console](https://github.com/digitalsats/gmat2020a_box/wiki/Viewing-the-GMAT-GUI/_edit#virtualbox-provided-console).
+* X - if you are comfortable with configuring the X Windowing System and your host's X server and SSH daemon, X will work, over ssh the command, and run on all supported hosts.
 
 # RDP
 
-RDP is primarily a Windows feature, but its server and viewer will
+RDP was primarily a Windows feature, but its server and viewer will
 run on all supported OSs.
 
 ## Install the Viewer for Your Host OS
@@ -101,7 +83,53 @@ shown, below, and the GMAT GUI will launch. The dialog box will only
 appear once.
 
 <img src="Pictures/100002010000066E000003B6E6E91F460D787932.png" style="width:6.9252in;height:3.9965in" />
-----------------------------------------------------------------------------------------------------------
+
+# VNC
+
+VNC is an older communication protocol for viewing desktops.
+Several VNC viewers are available on all supported OSs.
+Like git, install one you are familiar with or like.
+
+## Install the VNC Server On the gmat2020a_box
+
+From a Vagrant ssh console issue:
+
+``` command
+ /vagrant/add_vncserver.sh
+ ```
+
+## Connect To the gmat2020a\_box Via a VNC Client
+
+Enter "localhost:5901" to specify the gmat2020a\_box IP address and port in your VNC client.
+
+## Logging Into gmat2020a\_box Via VNC
+
+After connecting to the gmat\_build box you will see the following login
+page:
+
+<img src="Pictures/10000201000007060000051676018827CB224FB2.png" style="width:6.9252in;height:5.0146in" />
+
+The vagrant user password is vagrant.
+The Ubuntu desktop will appear, running the Initial Setup
+Application.
+
+<img src="Pictures/1000020100000F40000008B466E74AA90A591FCC.png" style="width:6.9252in;height:3.9516in" />
+
+Quit the Initial Setup Application by clicking on "Initial Setup" in the
+upper left of the screen and selecting Quit.
+
+The GMAT.Desktop icon may appear on the upper left of the window as
+shown or may just say GMAT. In either case, double click on the
+icon. Depending on the Ubuntu Gnome level, the following dialog box
+may appear next:
+
+<img src="Pictures/1000020100000518000001B02DB8CB02DAB336A0.png" style="width:6.9252in;height:2.2937in" />
+
+Click on the "Trust and Launch" button. The icon will transform as
+shown, below, and the GMAT GUI will launch. The dialog box will only
+appear once.
+
+<img src="Pictures/100002010000066E000003B6E6E91F460D787932.png" style="width:6.9252in;height:3.9965in" />
 
 # VirtualBox Provided Console
 
@@ -203,3 +231,4 @@ From the vagrant ssh session issue:
 ```
 
 The GMAT GUI application should start and display on your host.
+
