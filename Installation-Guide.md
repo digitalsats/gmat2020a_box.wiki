@@ -3,7 +3,7 @@
 To simplify setting up the GMAT build environment, the Smallsats open
 source project is providing an Ubuntu virtual machine with the GMAT
 development environment preinstalled. This is packaged as a Vagrant
-virtual machine, [box](#boxterm), and
+virtual machine, [box](./Installation-Guide#vagrant-terminology), and
 accompanying bash scripts.
 
 This write up is intended to guide those interested on installing the
@@ -59,7 +59,7 @@ document.
 Term | Explanation
 --- | ---
 | base box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box.
-| box {#boxterm} | A virtual machine instance, defined by a Vagrantfile, see below. AKA guest.
+| box | A virtual machine instance, defined by a Vagrantfile, see below. AKA guest.
 | guest | See box, above.
 | host | The "real" machine running Linux, Windows or OSx.
 | provider | The virtual machine's virtualization application or environment. The default is VirtualBox. There are a host of other providers available, including VMware, esxi, Digital Ocean, AWS, Google, Azure and docker. A Vagrantfile can specify one or more providers. The providers are checked in a user specified order to see which is to be used. 
