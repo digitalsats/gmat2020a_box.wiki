@@ -13,7 +13,7 @@ server.
 from your host OS's VNC viewer. An **add\_vncserver.sh** script file is
 included in the repository file to install and configure gmat\_build's VNC
 server.
-* Virtual Box Console - You will have to modify the Vagrantfile and your Ubuntu box via both VBoxManage and the VirtualBox GUI, to enable the Ubuntu console, see [VirtualBox Provided Console**](#_toc572).
+* Virtual Box Console - You will have to modify the Vagrantfile and your Ubuntu box via both VBoxManage and the VirtualBox GUI.
 * X - if you are comfortable with configuring the X Windowing System and your host's X server and SSH daemon, X will work, over ssh the command, and run on all supported hosts.
 
 # RDP
