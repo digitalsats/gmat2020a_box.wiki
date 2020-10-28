@@ -17,7 +17,7 @@ has administrative capabilities.
 
 Check to see if XCode is already installed by invoking Launchpad, then
 type xcode in Launchpad's search bar. If XCode is already installed,
-skip to [the HomeBrew section](https://github.com/digitalsats/gmat2020a_box/wiki/Installing-on-a-OSx-Macintosh-System#homebrew).
+skip to [the HomeBrew section](./Installing-on-a-OSx-Macintosh-System#homebrew).
 
 ### Install XCode
 XCode can take several hours to install, even on a fast network, so be
@@ -75,12 +75,12 @@ package. To see if git has been installed enter in the terminal app, enter:
 git --version
 ```
 
-If git is installed, skip to the [VirtualBox](https://github.com/digitalsats/gmat2020a_box/wiki/_new#virtualbox)
+If git is installed, skip to the [VirtualBox](./Installing-on-a-OSx-Macintosh-System#virtualbox)
 section.
 
 ## A Git Client
 
-See [Git Client](https://github.com/digitalsats/gmat2020a_box/wiki/Git-Client), above.
+See [Git Client](./Git-Client), above.
 
 ### VirtualBox
 
