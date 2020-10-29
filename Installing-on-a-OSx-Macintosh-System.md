@@ -149,4 +149,4 @@ site.
 
 Congratulations, you have installed Vagrant on your OSX machine. Please
 skip to the section on [obtaining the digitalsats/gmat2020a_box
-repository](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#Obtain the digitalsats/gmat2020a_box Repository)
+repository](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#Obtain-the-digitalsats/gmat2020a_box-Repository)
