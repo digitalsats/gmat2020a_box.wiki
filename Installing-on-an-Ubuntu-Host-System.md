@@ -13,9 +13,8 @@ See [Git Client](./Git-Client), above.
 
 ### Get the VirtualBox Installation Files
 
-Open a browser window to [*Virtual
-Box*](https://www.virtualbox.org/wiki/Downloads). Select the
-VirtualBox Extension Pack to download the platform independent
+Open a browser window to the [*Virtual Box Download page*](https://www.virtualbox.org/wiki/Downloads).
+Select the VirtualBox Extension Pack to download the platform independent
 .extpack file. Then select the link to Linux distributions. Select
 your Ubuntu distribution to download the .deb file to your Downloads
 directory.
@@ -75,7 +74,7 @@ Verify Virtual Box can run a virtual machine by entering:
     VBoxManage startvm temporary --type headless
 ```
 
-Look for the message "VM "temporary" has been successfully started."
+Look for the message "VM temporary" has been successfully started."
 
 Delete the temporary VM by issuing the following commands:  
 
