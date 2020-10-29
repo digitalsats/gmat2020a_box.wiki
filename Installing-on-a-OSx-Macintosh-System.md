@@ -148,5 +148,5 @@ The version should match the version downloaded from the Vagrant web
 site.
 
 Congratulations, you have installed Vagrant on your OSX machine. Please
-skip to the section on [obtaining the Digital Sats
-repository](#5.Obtain the Digital Sats Repository|outline)
+skip to the section on [obtaining the digitalsats/gmat2020a_box
+repository](../gmat2020a_box)
