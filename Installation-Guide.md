@@ -59,7 +59,7 @@ document.
 Term | Explanation
 --- | ---
 | base&nbsp;box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box.
-| <a name="box"></a>box | A virtual machine instance, defined by a Vagrantfile, see below. AKA guest.
+| <a name="box"></a>box | A machine instance, defined by a [Vagrantfile](https://www.vagrantup.com/docs/vagrantfile). AKA guest.
 | guest | See box, above.
 | <a name="host"></a>host | The "real" machine running Linux, Windows or OSx.
 | provider | The virtual machine's virtualization application or environment. The default is VirtualBox. There are a host of other providers available, including VMware, esxi, Digital Ocean, AWS, Google, Azure and docker. A Vagrantfile can specify one or more providers. The providers are checked in a user specified order to see which is to be used. 
