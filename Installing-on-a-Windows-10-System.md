@@ -14,8 +14,8 @@ See [Git Client](./Git-Client), above.
 
 ### Get the VirtualBox Installation Files
 
-Open a browser window to [Virtual
-Box](https://www.virtualbox.org/wiki/Downloads). Select the VirtualBox
+Open a browser window to the [Virtual
+Box download page](https://www.virtualbox.org/wiki/Downloads). Select the VirtualBox
 Extension Pack to download the platform independent .extpack file. Then
 select the link to Windows hosts. Select Download to download the .msi
 file to your Downloads directory.
