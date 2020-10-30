@@ -7,7 +7,7 @@ Vagrant.
 
 ## Git Client
 
-See [Git Client](./Git-Client.md), above.
+See [Git Client](./Git-Client), above.
 
 ## VirtualBox
 
