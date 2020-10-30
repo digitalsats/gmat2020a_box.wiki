@@ -1,4 +1,4 @@
-# [Installation Guide](./Installation-Guide.md)
+# [Installation Guide](./Installation-Guide)
 ## [Git Client](./Git-Client.md)
 ## [Installing on a Windows 10 System](./Installing-on-a-Windows-10-System.md)
 ## [Installing on an Ubuntu Host System](./Installing-on-an-Ubuntu-Host-System.md)
