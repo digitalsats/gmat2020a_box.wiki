@@ -14,7 +14,7 @@ Windows or OSX is available.
 
 If desired, you may also use an Ubuntu 18.04 native host and clone the
 Smallsats git repository into your home directory. In this case, you can
-skip to the [section on installing GMAT dependencies](./Box-Setup.md).
+skip to the [section on installing GMAT dependencies](./Box-Setup).
 
 In the near future, OSX and Windows native development boxes will be
 made available.
