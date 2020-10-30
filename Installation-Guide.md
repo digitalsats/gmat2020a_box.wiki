@@ -14,7 +14,7 @@ Windows or OSX is available.
 
 If desired, you may also use an Ubuntu 18.04 native host and clone the
 Smallsats git repository into your home directory. In this case, you can
-skip to the [section on installing GMAT dependencies](./Box-Setup).
+skip to the [section on installing GMAT dependencies](./Box-Setup.md).
 
 In the near future, OSX and Windows native development boxes will be
 made available.
@@ -56,12 +56,12 @@ docker images. It has its own terminology, see below. It runs on Linux,
 Windows and OSx. The terms, below, will be used in the rest of this
 document.
 
-Term | Explanation
---- | ---
-| base&nbsp;box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box.
+| Term | Explanation |
+| :----: | --- |
+| base&nbsp;box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box. |
 | <a name="box"></a>box | A machine instance, defined by a [Vagrantfile](https://www.vagrantup.com/docs/vagrantfile). AKA guest.
-| guest | See box, above.
-| <a name="host"></a>host | The "real" machine running Linux, Windows or OSx.
-| provider | The virtual machine's virtualization application or environment. The default is VirtualBox. There are a host of other providers available, including VMware, esxi, Digital Ocean, AWS, Google, Azure and docker. A Vagrantfile can specify one or more providers. The providers are checked in a user specified order to see which is to be used.
-| snapshot | A method to quickly save and possibly restore the state of a box. Saving or restoring a sanpshot takes seconds.
-| Vagrantfile | Text file description of a box.
+| guest | See box, above. |
+| <a name="host"></a>host | The "real" machine running Linux, Windows or OSx. |
+| provider | The virtual machine's virtualization application or environment. The default is VirtualBox. There are a host of other providers available, including VMware, esxi, Digital Ocean, AWS, Google, Azure and docker. A Vagrantfile can specify one or more providers. The providers are checked in a user specified order to see which is to be used. |
+| snapshot | A method to quickly save and possibly restore the state of a box. Saving or restoring a sanpshot takes seconds. |
+| Vagrantfile | Text file description of a box. |

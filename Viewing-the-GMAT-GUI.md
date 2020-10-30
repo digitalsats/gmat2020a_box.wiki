@@ -51,7 +51,7 @@ From a Vagrant ssh console issue:
 
 From the gmat2020a\_box directory on your host machine, issue:
 
-```
+``` command
 vagrant rdp
 ```
 
@@ -60,29 +60,29 @@ vagrant rdp
 After connecting to the gmat\_build box you will see the following login
 page:
 
-<img src="Pictures/10000201000007060000051676018827CB224FB2.png" style="width:6.9252in;height:5.0146in" />
+<img src="./.Graphics/RDPLogon.png" style="width:6.9252in;height:5.0146in" title="RDP Login Page"/>
 
 The vagrant user password is vagrant.
 The Ubuntu desktop will appear, running the Initial Setup
 Application.
 
-<img src="Pictures/1000020100000F40000008B466E74AA90A591FCC.png" style="width:6.9252in;height:3.9516in" />
+<img src="./.Graphics/UbuntuInitialLogin.png" style="width:6.9252in;height:3.9516in" title="Ubuntu Initial Desktop"/>
 
 Quit the Initial Setup Application by clicking on "Initial Setup" in the
 upper left of the screen and selecting Quit.
 
-The GMAT.Desktop icon may appear on the upper left of the window as
-shown or may just say GMAT. In either case, double click on the
+The **GMAT.Desktop** icon may appear on the upper left of the window as
+shown or may just say **GMAT**. In either case, double click on the
 icon. Depending on the Ubuntu Gnome level, the following dialog box
 may appear next:
 
-<img src="Pictures/1000020100000518000001B02DB8CB02DAB336A0.png" style="width:6.9252in;height:2.2937in" />
+<img src="./.Graphics/UntrustedApplicationLauncher.png" style="width:6.9252in;height:2.2937in" title="Untrusted Application Launcer"/>
 
 Click on the "Trust and Launch" button. The icon will transform as
 shown, below, and the GMAT GUI will launch. The dialog box will only
 appear once.
 
-<img src="Pictures/100002010000066E000003B6E6E91F460D787932.png" style="width:6.9252in;height:3.9965in" />
+<img src="./.Graphics/UbuntuDesktopWithGMATIcon.png" style="width:6.9252in;height:3.9965in" title="Ubuntu Desktop With GMAT Icon"/>
 
 # VNC
 
@@ -101,35 +101,18 @@ From a Vagrant ssh console issue:
 ## Connect To the gmat2020a\_box Via a VNC Client
 
 Enter "localhost:5901" to specify the gmat2020a\_box IP address and port in your VNC client.
+The vagrant user password is vagrant.
 
 ## Logging Into gmat2020a\_box Via VNC
 
-After connecting to the gmat\_build box you will see the following login
-page:
+After connecting to the gmat\_build box you will see the following Desktop:
 
-<img src="Pictures/10000201000007060000051676018827CB224FB2.png" style="width:6.9252in;height:5.0146in" />
+<img src="./.Graphics/VNCDesktop.png" style="width:6.9252in;height:5.0146in" title="VNC Desktop" />
 
-The vagrant user password is vagrant.
-The Ubuntu desktop will appear, running the Initial Setup
-Application.
+Select "Use default config".
 
-<img src="Pictures/1000020100000F40000008B466E74AA90A591FCC.png" style="width:6.9252in;height:3.9516in" />
-
-Quit the Initial Setup Application by clicking on "Initial Setup" in the
-upper left of the screen and selecting Quit.
-
-The GMAT.Desktop icon may appear on the upper left of the window as
-shown or may just say GMAT. In either case, double click on the
-icon. Depending on the Ubuntu Gnome level, the following dialog box
-may appear next:
-
-<img src="Pictures/1000020100000518000001B02DB8CB02DAB336A0.png" style="width:6.9252in;height:2.2937in" />
-
-Click on the "Trust and Launch" button. The icon will transform as
-shown, below, and the GMAT GUI will launch. The dialog box will only
-appear once.
-
-<img src="Pictures/100002010000066E000003B6E6E91F460D787932.png" style="width:6.9252in;height:3.9965in" />
+The GMAT icon will appear on the Desktop.
+Double click on it to launch GMAT.
 
 # VirtualBox Provided Console
 
@@ -146,11 +129,7 @@ vb.gui = true
 vb.customize modifyvm, :id, --vram [desired vramsize in MB]
 ```
 
-Change the
-
-``` ruby
-vramsize = "3072"
-```
+A vramsize of 128 is a good number.
 
 As always after modifying and saving the Vagrantfile, issue:
 
@@ -172,9 +151,17 @@ VBoxManage setextradata gmat2020a_box CustomVideoMode1 1920x1080x32
 ## Use the VirtualBox GUI to Modify Display Settings
 
 Finally, modify the VirtualBox GUI to change the display settings to
-increase the scale factor, as shown below:
+increase the scale factor.
 
-<img src="Pictures/100002010000051A000004AE79B9C3D15917D6E0.png" style="width:6.9252in;height:6.352in" />
+Bring up the Virtual Box GUI by double clicking on the VirtualBox icon.
+The Virtual Box GUI will appear.
+Select your GMAT2020a_box virtual machine.
+Then select Settings from the top panel and then Display from the dialog box.
+The following window will appear.
+
+<img src="./.Graphics/VBDisplayGUI.png" style="width:6.9252in;height:6.352in" title="Display Dialog Box" />
+
+Set the Scale Factor to 200% and click OK.
 
 ## Logging Into gmat2020a\_box Via the VirtualBox Console
 
@@ -188,14 +175,14 @@ vagrant up
 Then log into gmat2020a\_box using the VirtualBox provided GUI.
 The following desktop will appear:
 
-<img src="Pictures/100002010000066E000003B6E6E91F460D787932.png" style="width:6.9252in;height:3.9965in" />
+<img src="./.Graphics/UbuntuInitialLogin.png" style="width:6.9252in;height:3.9516in" title=" VB Ubuntu Initial Desktop"/>
 
 The GMAT.Desktop icon may appear on the upper left of the window as
 shown or may just say GMAT. In either case, double click on the
 icon. Depending on the Ubuntu Gnome level, the following dialog box
 may appear next:
 
-<img src="Pictures/1000020100000518000001B02DB8CB02DAB336A0.png" style="width:6.9252in;height:2.2937in" />
+<img src="./.Graphics/UntrustedApplicationLauncher.png" style="width:6.9252in;height:2.2937in" title="Untrusted Application Launcer"/>
 
 Click on the "Trust and Launch" button. The icon will transform as
 shown, below, and the GMAT GUI will launch.
@@ -231,4 +218,6 @@ From the vagrant ssh session issue:
 ```
 
 The GMAT GUI application should start and display on your host.
+
+<img src="./.Graphics/GMATXGUI.png" title="GMAT X GUI"/>
 

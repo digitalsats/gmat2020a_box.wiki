@@ -9,8 +9,9 @@ development Vagrant machine named "gmat2020a_build" and all files needed to popu
 Use a web browser to navigate to the [digitalsats/gmat2020a_box repository](https://github.com/digitalsats/gmat2020a_box).
 You will see a green "Code" button.
 Click on it and choose one of the options provided.
+<img src="./.Graphics/ObtainRepository.png" title="Download Choices">
 
-If you choose a zip file, you will not be able to alter the GitHub repository.
+If you choose "Download ZIP", you will not be able to alter the GitHub repository.
 
 The easiest way to to obtain the repository is to copy the repository's URL and paste it into your git client's clone dialog,
 or if using a git command line tool, enter:
