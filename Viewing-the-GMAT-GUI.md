@@ -192,7 +192,7 @@ shown, below, and the GMAT GUI will launch.
 ## Install an X Server On Your Host
 ### Windows 10 Hosts
 
-Follow the instruction on the [CygwinX Installation Page](https://x.cygwin.com/docs/ug/setup.html) to install and start CygwinX.
+Follow the instructions on the [CygwinX Installation Page](https://x.cygwin.com/docs/ug/setup.html) to install and start CygwinX.
 
 ### OSx
 
