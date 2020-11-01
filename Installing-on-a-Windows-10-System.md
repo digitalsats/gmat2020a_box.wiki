@@ -58,7 +58,7 @@ the Virtual Box web site.
 Verify Virtual Box can run a virtual machine by entering:
 
 ``` command
-vboxmanage createvm --name temporary --ostype Ubuntu\_64 –-register  
+vboxmanage createvm --name temporary --ostype Ubuntu_64 –-register  
 vboxmanage startvm temporary --type headless
 ```
 
