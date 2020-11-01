@@ -136,7 +136,7 @@ ln -s [path to desired directory] .vagrant.d
 
 If you want to add a shell environment variable:
 
-* Edit the shell start up file in your home directory \[either .bashrc or .zshrc, \[depending on OSx release\] and add the following line:  
+* Edit the shell start up file in your home directory \[either .bashrc or .zshrc, depending on OSx release\] and add the following line:  
 
 ``` bash
 export VAGRANT_HOME=[path to desired directory]
