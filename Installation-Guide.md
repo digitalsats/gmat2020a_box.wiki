@@ -1,6 +1,6 @@
 # Introduction
 
-To simplify setting up the GMAT build environment, the Smallsats open
+To simplify setting up the GMAT build environment, the DigitalSats open
 source project is providing an Ubuntu virtual machine with the GMAT
 development environment preinstalled. This is packaged as a Vagrant
 virtual machine, <a href="#box">box</a>, and
