@@ -73,7 +73,7 @@ This will run the cmake and make commands against the "official" GMAT directory.
 Two executables will be created in ~/gmat/application/bin.
 
 * GMAT - The display version. This can be run from an an ssh session, if your host has an X server, an RDP/VNC desktop viewer, an XTerminal or from the virtual box's GUI terminal, see
-[Viewing the GMAT GUI](Viewing the GMAT GUI|outline), below.
+[Viewing the GMAT GUI](./Viewing-the-GMAT-GUI), below.
 * GMATConsole - the line mode console version.
 
 After the script completes, it might be a good place to take a snapshot, see
