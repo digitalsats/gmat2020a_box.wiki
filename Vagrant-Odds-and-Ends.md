@@ -131,7 +131,7 @@ mkdir -p [path to desired directory]
 
 If you want to use a symlink enter:
 ``` command
-ln -s \[path to desired directory\] .vagrant.d
+ln -s [path to desired directory] .vagrant.d
 ```
 
 If you want to add a shell environment variable:
