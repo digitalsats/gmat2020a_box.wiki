@@ -1,16 +1,16 @@
 This section is intended to guide digitalsats open source team members on
-installing the GMAT development virtual machine using Vagrant on OSx. It
-assumes nothing other than OSx has been installed.
+installing the GMAT development virtual machine using Vagrant on macOS. It
+assumes nothing other than macOS has been installed.
 
 Unfortunately, one of the prerequisites, XCode, required an Apple
-Developer License until OSx release 10.9 Mavericks. Unless the team
-member has an active Apple Developer License, OSx 10.9 is the minimum
+Developer License until macOS release 10.9 Mavericks. Unless the team
+member has an active Apple Developer License, macOS 10.9 is the minimum
 release that can be used.
 
 # Install Prerequisites
 
 Our Vagrant box has five prerequisites, XCode, Homebrew, a git client, Virtual
-Box and Vagrant. To install these, log into your OSx machine as a user that
+Box and Vagrant. To install these, log into your macOS machine as a user that
 has administrative capabilities.
 
 ## XCode
@@ -147,6 +147,6 @@ vagrant --version
 The version should match the version downloaded from the Vagrant web
 site.
 
-Congratulations, you have installed Vagrant on your OSX machine. Please
+Congratulations, you have installed Vagrant on your macOS machine. Please
 skip to the section on [obtaining the digitalsats/gmat2020a_box
 repository](https://github.com/digitalsats/gmat2020a_box/wiki/Host-Common-Setup#Obtain-the-digitalsats/gmat2020a_box-Repository)
