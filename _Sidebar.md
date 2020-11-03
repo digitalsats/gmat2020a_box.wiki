@@ -2,7 +2,7 @@
 ## [Git Client](./Git-Client)
 ## [Installing on a Windows 10 System](./Installing-on-a-Windows-10-System)
 ## [Installing on an Ubuntu Host System](./Installing-on-an-Ubuntu-Host-System)
-## [Installing on an OSx Macintosh System](./Installing-on-a-OSx-Macintosh-System)
+## [Installing on macOS](./Installing-on-macOS)
 ## [Host Common Setup](./Host-Common-Setup)
 ## [Box Setup](./Box-Setup)
 ## [Viewing the GMAT GUI](./Viewing-the-GMAT-GUI)
