@@ -17,7 +17,7 @@ has administrative capabilities.
 
 Check to see if XCode is already installed by invoking Launchpad, then
 type xcode in Launchpad's search bar. If XCode is already installed,
-skip to [the Install XCode Command Line Tools section](./Installing-on-a-OSx-Macintosh-System#install-xcode-command-line-tools).
+skip to [the Install XCode Command Line Tools section](./Installing-on-macOS#install-xcode-command-line-tools).
 
 ### Install XCode
 XCode can take several hours to install, even on a fast network, so be
