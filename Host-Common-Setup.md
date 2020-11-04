@@ -4,7 +4,7 @@ The setup is common to all host platforms.
 # Obtain the digitalsats/gmat2020a_box Repository
 
 On all OS's enter the following commands to obtain a digitalsats GMAT
-development Vagrant machine named "gmat2020a_build" and all files needed to populate it.
+development Vagrant machine named "gmat2020a_box" and all files needed to populate it.
 
 Use a web browser to navigate to the [digitalsats/gmat2020a_box repository](https://github.com/digitalsats/gmat2020a_box).
 You will see a green "Code" button.
