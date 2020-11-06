@@ -76,6 +76,8 @@ vagrant ssh
 ## Use Vagrant to Boot the gmat2020a_box
 
 Vagrant commands to control the gmat2020a_box must be issued from the gmat2020a_box directory, just downloaded.
+For a more complete explanation of the Vagrant command line interface, please see the [Vagrant Command Line Interface page](https://www.vagrantup.com/docs/cli).
+
 Change to your home directory and then issue:
 ``` command
 cd gmat2020a_box
@@ -96,3 +98,5 @@ exit
 command to log out of the box.
 This might be a good place to take a snapshot, see
 [Snapshots](./Host-Common-Setup#snapshots).
+
+Continue with the [section on setting up the gmat2020a_box](./Box-Setup#install-gmat-dependencies).
