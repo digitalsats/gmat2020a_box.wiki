@@ -58,7 +58,7 @@ document.
 
 | Term | Explanation |
 | :----: | --- |
-| <a name="base_box"></a>base&nbsp;box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box. |
+| <a name="base-box"></a>base&nbsp;box | A box, see below, containing a minimum version of an operating system. Usually, supplied by OS distributors or volunteers. gmat\_build is currently based on an Ubuntu 18.04 base box. |
 | <a name="box"></a>box | A machine instance, defined by a [Vagrantfile](https://www.vagrantup.com/docs/vagrantfile). AKA guest.
 | guest | See box, above. |
 | <a name="host"></a>host | The "real" machine running Linux, Windows or OSx. |
