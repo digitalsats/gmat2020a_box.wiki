@@ -102,4 +102,4 @@ site.
 
 Congratulations, you have installed Vagrant on your Windows machine.
 Please skip to the section on [obtaining the Digital Sats
-repository](#5.Obtain the Digital Sats Repository|outline).
+repository](./Host-Common-Setup#obtain-the-digitalsats-repository).
