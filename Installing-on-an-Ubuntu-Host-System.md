@@ -139,4 +139,4 @@ site.
 
 Congratulations, you have installed Vagrant on your Ubuntu machine.
 Please skip to the section on [obtaining the Digital Sats
-repository](./Host-Common-Setup#obtain-the-digitalsatsgmat2020a_box-repository).
+repository](./Host-Common-Setup#obtain-the-digitalsats-repository).
