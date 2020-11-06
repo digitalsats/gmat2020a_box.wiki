@@ -73,7 +73,7 @@ vagrant up
 vagrant ssh
 ```
 
-## Use Vagrant to Boot gmat2020a_box
+## Use Vagrant to Boot the gmat2020a_box
 
 Vagrant commands to control the gmat2020a_box must be issued from the gmat2020a_box directory, just downloaded.
 Change to your home directory and then issue:
@@ -82,4 +82,17 @@ cd gmat2020a_box
 vagrant up
 ```
 
-This will download the Ubuntu [base box](https://github.com/digitalsats/gmat2020a_box/wiki/Installation-Guide#base-box).
+This will download the Ubuntu [base box](https://github.com/digitalsats/gmat2020a_box/wiki/Installation-Guide#base-box)
+and boot it for the first time.
+After it has booted, you can issue:
+``` command
+vagrant ssh
+```
+to log into the gmat2020a_box as user vagrant.
+Use the Linux
+``` command
+exit
+```
+command to log out of the box.
+This might be a good place to take a snapshot, see
+[Snapshots](./Host-Common-Setup#snapshots).
