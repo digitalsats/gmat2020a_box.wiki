@@ -72,3 +72,14 @@ vagrant snapshot restore [name]
 vagrant up  
 vagrant ssh
 ```
+
+## Use Vagrant to Boot gmat2020a_box
+
+Vagrant commands to control the gmat2020a_box must be issued from the gmat2020a_box directory, just downloaded.
+Change to your home directory and then issue:
+``` command
+cd gmat2020a_box
+vagrant up
+```
+
+This will download the Ubuntu [base box](https://github.com/digitalsats/gmat2020a_box/wiki/Installation-Guide#base-box).
