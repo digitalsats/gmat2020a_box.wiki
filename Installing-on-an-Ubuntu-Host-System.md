@@ -138,5 +138,4 @@ The version should match the version downloaded from the Vagrant web
 site.
 
 Congratulations, you have installed Vagrant on your Ubuntu machine.
-Please skip to the section on [obtaining the Digital Sats
-repository](./Host-Common-Setup#obtain-the-digitalsats-repository).
+Please skip to the section on [Host-Common-Setup](./Host-Common-Setup#obtain-the-digitalsats-repository).
