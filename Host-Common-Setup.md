@@ -11,7 +11,7 @@ You will see a green "Code" button.
 Click on it and choose one of the options provided.
 <img src="./.Graphics/ObtainRepository.png" title="Download Choices">
 
-The way to to obtain the repository is to enter:
+Next obtain the repository:
 
 ``` command
 cd ~  
