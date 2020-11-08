@@ -32,7 +32,7 @@ Installing the Virtual Box extension pack is a little more involved. To
 install it you must use the VBoxManage command line:
 
 ``` command
-sudo vboxmanage extpack install [Full path to Oracle Extension Pack just downloaded]
+sudo vboxmanage extpack install [full path to Oracle Extension Pack just downloaded]
 ```
 
 The first time you run the command, it will ask you to accept the Oracle
