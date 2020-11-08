@@ -26,7 +26,7 @@ repository into it.
 ## Vagrantfile
 
 One of the files included in the repository is a Vagrantfile which is used by the Vagrant software to describe a Vagrant Box.
-The gmat2020a_box is a Ubuntu 18.04 box.
+The gmat2020a_box will be set up as a Ubuntu 18.04 box.
 
 ## Scripts
 All scripts in the repository have the .sh extension.
