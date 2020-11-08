@@ -46,30 +46,6 @@ Vagrantfile. This is what it uses to identify its boxes (VMs). If there
 is no Vagrantfile in the current directory, the vagrant command will
 search for Vagrantfiles in all directories leading to the host system's
 root. A Vagrantfile for the GMAT build Ubuntu box is supplied in the
-Digital Sats repository.
-
-## Snapshots
-
-Many of the steps in this section take hours to run. It is a good idea
-to periodically issue the following commands from the same directory
-that the Vagrantfile is in.
-
-``` command
-vagrant halt  
-vagrant snapshot save [name]  
-vagrant up  
-vagrant ssh
-```
-
-If for some reason, you wish to revert to a saved snapshot, issue the
-following sequence from the same directory the Vagrantfile is in.
-
-``` command
-vagrant halt  
-vagrant snapshot restore [name]  
-vagrant up  
-vagrant ssh
-```
 
 ## Use Vagrant to Boot the gmat2020a_box
 
@@ -96,5 +72,28 @@ exit
 command to log out of the box.
 This might be a good place to take a snapshot, see
 [Snapshots](./Host-Common-Setup#snapshots).
+
+## Snapshots
+
+Many of the steps in this section take hours to run. It is a good idea
+to periodically issue the following commands from the same directory
+that the Vagrantfile is in.
+
+``` command
+vagrant halt  
+vagrant snapshot save [name]  
+vagrant up  
+vagrant ssh
+```
+
+If for some reason, you wish to revert to a saved snapshot, issue the
+following sequence from the same directory the Vagrantfile is in.
+
+``` command
+vagrant halt  
+vagrant snapshot restore [name]  
+vagrant up  
+vagrant ssh
+```
 
 Continue with the [section on setting up the gmat2020a_box](./Box-Setup#install-gmat-dependencies).
