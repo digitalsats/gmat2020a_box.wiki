@@ -23,7 +23,7 @@ directory.
 
 Enter:
 ``` command
-sudo apt install Downloads/[VirtualBox .deb file just downloaded]
+sudo apt install [full path to VirtualBox .deb file just downloaded]
 ```
 
 ### Install VirtualBox Extensions
@@ -32,7 +32,7 @@ Installing the Virtual Box extension pack is a little more involved. To
 install it you must use the VBoxManage command line:
 
 ``` command
-sudo vboxmanage extpack install Downloads/[Oracle Extension Pack just downloaded]
+sudo vboxmanage extpack install [Full path to Oracle Extension Pack just downloaded]
 ```
 
 The first time you run the command, it will ask you to accept the Oracle
