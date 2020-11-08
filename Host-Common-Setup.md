@@ -14,7 +14,8 @@ Click on it and choose one of the options provided.
 Next obtain the repository:
 
 ``` command
-cd ~  
+cd ~
+rm -rf gmat2020a_box
 git clone https://github.com/digitalsats/gmat2020a_box
 ```
 
