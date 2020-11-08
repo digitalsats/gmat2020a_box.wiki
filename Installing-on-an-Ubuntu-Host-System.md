@@ -95,7 +95,7 @@ Download the appropriate version of Vagrant for your Linux distribution.
 If the Vagrant download was **not** a .zip file, use your distribution's
 tools to install the downloaded file.
 
-If you used your OS's tools to install Vagrant skip to the [Verify Vagrant Install ](#Verify Vagrant Install)section,
+If you used your OS's tools to install Vagrant skip to the [Verify Vagrant Install ](#Verify-Vagrant-Install) section,
 below.
 
 If you downloaded a .zip file, install the unzip command. Enter:
@@ -138,4 +138,4 @@ The version should match the version downloaded from the Vagrant web
 site.
 
 Congratulations, you have installed Vagrant on your Ubuntu machine.
-Please skip to the section on [Host-Common-Setup](./Host-Common-Setup#obtain-the-digitalsats-repository).
+Please skip to the section on [Host Common Setup](./Host-Common-Setup#obtain-the-digitalsats-repository).
