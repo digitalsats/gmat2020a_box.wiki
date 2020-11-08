@@ -98,7 +98,7 @@ tools to install the downloaded file.
 If you used your OS's tools to install Vagrant skip to the [Verify Vagrant Install ](#Verify Vagrant Install)section,
 below.
 
-If you downloaded a .zip file, enter:
+If you downloaded a .zip file, install the unzip command. Enter:
 
 ``` command
 sudo apt -y install unzip
