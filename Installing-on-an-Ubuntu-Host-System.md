@@ -2,8 +2,16 @@ Log into your system as a user that has sudo privileges.
 
 # Install Prerequisites
 
-The GMAT2020_boxx has three host prerequisites, a git client, Virtual Box and
+The GMAT2020_boxx has five host prerequisites curl, bsdtar, a git client, Virtual Box and
 Vagrant.
+
+## curl and bsdtar
+
+A few Ubuntu distributions don't have curl and/or bsdtar. To install these packages, enter:
+``` command
+sudo apt install -y curl bsdtar
+```
+The apt command won't do anything if the packages are already installed, so it is safe to issue the above command.
 
 ## Git Client
 
