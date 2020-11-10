@@ -81,7 +81,7 @@ to log into the gmat2020a_box as user vagrant.  **If you receive the following e
 >
 >Error message given during initialization: Unable to resolve dependency: user requested 'vagrant-disksize (= 0.1.3)
 
-Run the following command to re-install all plugins
+Run the following commands to re-install all plugins and to log into the gmat2020a_box as user vagrant.
 ``` command
 vagrant plugin expunge --reinstall
 vagrant ssh
