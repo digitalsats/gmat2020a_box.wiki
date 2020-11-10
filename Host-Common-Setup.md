@@ -86,7 +86,7 @@ Run the following command to re-install all plugins
 vagrant plugin expunge --reinstall
 ```
 
-Use the Linux
+Otherwise, use the Linux
 ``` command
 exit
 ```
