@@ -44,22 +44,21 @@ sudo vboxmanage extpack install [full path to Oracle Extension Pack just downloa
 ```
 
 The first time you run the command, it will ask you to accept the Oracle
-license. Then it will output lines similar to the ones below:
+license:
+Do you agree to these license terms and conditions (y/n)?
+If you agree, pres the lower case y key.
 
-``` console
+Then it will output lines similar to the ones below:
+
 License accepted. For batch installation add
-
 --accept-license=xxx
-```
-
 to the VBoxManage command line.
 
+For some installations, the following is required:
 Rerun the vboxmanage command, above, adding the --accept-license
 text to the command:
 
-``` command
 sudo vboxmanage extpack install --accept-license=xxx Downloads/[Oracle Extension Pack just downloaded]
-```
 
 ### Verify VirtualBox Is Installed and Can Perform Commands
 
