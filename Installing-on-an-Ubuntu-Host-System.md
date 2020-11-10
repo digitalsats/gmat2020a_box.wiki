@@ -54,7 +54,8 @@ License accepted. For batch installation add
 --accept-license=xxx
 to the VBoxManage command line.
 
-For some installations, the following is required:
+You might be able to skip the following, but for some installations, the following is required:
+
 Rerun the vboxmanage command, above, adding the --accept-license
 text to the command:
 
