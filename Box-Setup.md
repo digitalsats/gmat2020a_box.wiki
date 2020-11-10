@@ -10,37 +10,6 @@ vagrant ssh
 ```
 from the gmat2020a_box directory, if not already logged into the gmat2020a_box.
 
-All the shell scripts discussed in the rest of this document are designed to be restartable, as they may take a long time to run.
-They are also designed to be run from any directory.
-So they can be invoked by issuing:
-
-``` command
-/vagrant/[scriptname].sh
-```
-or
-
-``` command
-cd /vagrant
-./[scriptname].sh
-```
-
-or
-
-``` command
-cd
-cp -p /vagrant/*.sh .
-./[scriptname].sh
-```
-or
-
-Just about anything else.
-The rest of this document will use the
-
-``` command
-/vagrant/[scriptname].sh
-```
-syntax, although any of the above can be used.
-
 On the gmat\_build box issue:
 ``` command
 /vagrant/gmat_dependencies.sh
