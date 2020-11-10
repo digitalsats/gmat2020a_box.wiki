@@ -61,10 +61,10 @@ vagrant ssh
 ```
 to log into the gmat2020a_box as user vagrant.  If you receive the following error message:
 >Vagrant failed to initialize at a very early stage:
-
-The plugins failed to initialize correctly. This may be due to manual
-modifications made within the Vagrant home directory. Vagrant can
-attempt to automatically correct this issue by running:
+>
+>The plugins failed to initialize correctly. This may be due to manual
+>modifications made within the Vagrant home directory. Vagrant can
+>attempt to automatically correct this issue by running:
 
   vagrant plugin repair
 
