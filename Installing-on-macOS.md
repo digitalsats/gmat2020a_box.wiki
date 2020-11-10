@@ -143,9 +143,7 @@ Verify vagrant is installed by entering:
 ``` command
 vagrant --version
 ```
-
-The version should match the version downloaded from the Vagrant web
-site.
+vagrent will display its version.
 
 Congratulations, you have installed Vagrant on your macOS machine. Please
 skip to the section on [obtaining the digitalsats/gmat2020a_box
