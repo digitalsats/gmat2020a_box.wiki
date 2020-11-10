@@ -59,7 +59,33 @@ After it has booted, you can issue:
 ``` command
 vagrant ssh
 ```
-to log into the gmat2020a_box as user vagrant.
+to log into the gmat2020a_box as user vagrant.  If you receive the following error message >
+```Vagrant failed to initialize at a very early stage:
+
+The plugins failed to initialize correctly. This may be due to manual
+modifications made within the Vagrant home directory. Vagrant can
+attempt to automatically correct this issue by running:
+
+  vagrant plugin repair
+
+If Vagrant was recently updated, this error may be due to incompatible
+versions of dependencies. To fix this problem please remove and re-install
+all plugins. Vagrant can attempt to do this automatically by running:
+
+  vagrant plugin expunge --reinstall
+
+Or you may want to try updating the installed plugins to their latest
+versions:
+
+  vagrant plugin update
+
+Error message given during initialization: Unable to resolve dependency: user requested 'vagrant-disksize (= 0.1.3)```
+
+Run the following command to re-install all plugins
+``` command
+vagrant plugin expunge --reinstall
+```
+
 Use the Linux
 ``` command
 exit
