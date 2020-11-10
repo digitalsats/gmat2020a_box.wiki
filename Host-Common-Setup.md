@@ -84,9 +84,10 @@ to log into the gmat2020a_box as user vagrant.  If you receive the following err
 Run the following command to re-install all plugins
 ``` command
 vagrant plugin expunge --reinstall
+vagrant ssh
 ```
 
-Otherwise, use the Linux
+Once you can successfully run vagrant ssh, use the Linux
 ``` command
 exit
 ```
