@@ -59,7 +59,7 @@ After it has booted, you can issue:
 ``` command
 vagrant ssh
 ```
-to log into the gmat2020a_box as user vagrant.  If you receive the following error message:
+to log into the gmat2020a_box as user vagrant.  **If you receive the following error message**:
 >Vagrant failed to initialize at a very early stage:
 >
 >The plugins failed to initialize correctly. This may be due to manual
