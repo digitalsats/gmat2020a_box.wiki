@@ -97,7 +97,7 @@ This might be a good place to take a snapshot, see
 
 ## Snapshots
 
-Many of the steps in the next section take hours to run. It is a good idea
+Many of the steps in the next sections take hours to run. It is a good idea
 to periodically issue the following commands from the same directory
 that the Vagrantfile is in.
 
